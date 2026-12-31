@@ -9,11 +9,12 @@ title: Проекты — Карина Кайсарова
 
 | Проект | Кратко | Стек / ключевое | Ссылка |
 |---|---|---|---|
-| used-car-valuation-service (private) | Модель для оценки рыночной стоимости автомобилей (рекомендована CatBoost) | Python, CatBoost, LightGBM | (private — по запросу) |
-| HR-analitics | Анализ HR-метрик — ноутбук с выводами и заметками | Jupyter Notebook, pandas | https://github.com/karinakaisarova-prog/HR-analitics |
-| Business-Metrics-Analysis-Saransk | Дашборд и анализ бизнес-метрик по Саранску | BI / визуализация | https://github.com/karinakaisarova-prog/Business-Metrics-Analysis-Saransk |
-| TED-talks | Анализ данных по TED Talks (ANALYSIS.md) | Аналитика данных | https://github.com/karinakaisarova-prog/TED-talks |
-| eda-spb-apataments-sales | Исследовательский анализ продаж квартир в Санкт-Петербурге | Jupyter Notebook, EDA | https://github.com/karinakaisarova-prog/eda-spb-apataments-sales |
-| taxi-demand-forecasting (private) | Прогноз часового спроса на такси (в доработке) | Time Series, CatBoost, SARIMA | (private — по запросу) |
-| telecom-churn-prediction (private) | Прогнозирование оттока клиентов «ТелеДом» (ROC-AUC 0.90 на тестовой выборке) | CatBoost, ML Pipeline | (private — по запросу) |
-| saransk-business-metrics-analysi (private) | Приватная версия бизнес-метрик Саранска | BI / internal | (private — по запросу) |
+| HR-analitics | Анализ HR-метрик: удовлетворённость и риск увольнения | Jupyter Notebook, pandas | https://github.com/karinakaisarova-prog/HR-analitics |
+| TED-talks | Анализ выступлений TED и дашборд | Yandex DataLens | https://github.com/karinakaisarova-prog/TED-talks |
+| Business-Metrics-Analysis-Saransk | Бизнес-метрики сервиса доставки еды в Саранске | BI, визуализация | https://github.com/karinakaisarova-prog/Business-Metrics-Analysis-Saransk |
+| google-drive-file-renamer | Переименование файлов на Google Диске | Google Apps Script | https://github.com/karinakaisarova-prog/google-drive-file-renamer |
+
+Учебные проекты в закрытых репозиториях (по запросу):
+
+- **Data Science:** отток клиентов связи, выбор региона для бурения, токсичные комментарии, активность покупателей, прогноз удоя и вкуса молока, спрос на такси, оценка автомобиля с пробегом.
+- **Аналитика данных:** A/B-тест, аренда самокатов, финансирование стартапов, рынок квартир Санкт-Петербурга, игровая индустрия.
