@@ -58,7 +58,6 @@
 
 ### Рабочая автоматизация
 - [Google Drive File Renamer](https://github.com/karinakaisarova-prog/google-drive-file-renamer) — переименование файлов через Google Apps Script.
-- [Автоматизация реестра приложений](https://github.com/karinakaisarova-prog/application-register-automation) — ранняя версия макросов Excel и Word (архив).
 
 ### Приложения
 - Собственные приложения и эксперименты — в закрытых репозиториях.
