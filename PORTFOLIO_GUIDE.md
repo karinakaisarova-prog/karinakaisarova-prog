@@ -14,10 +14,8 @@ Some repositories are published as complete case studies; others are concise dem
 
 | Repository | Area | What a reader can explore | Recommended documentation improvements |
 |---|---|---|---|
-| [TED-talks](https://github.com/karinakaisarova-prog/TED-talks) | Data analysis / BI | Analysis notes, business questions, and a linked DataLens dashboard | Make the methodology, dashboard screenshots, and analytical limitations easy to find |
 | [HR-analitics](https://github.com/karinakaisarova-prog/HR-analitics) | HR analytics / machine learning | Notebook-based analysis and model metrics | Correct the repository spelling when convenient, cite the dataset source, and document reproducibility |
 | [Business-Metrics-Analysis-Saransk](https://github.com/karinakaisarova-prog/Business-Metrics-Analysis-Saransk) | Business analytics / BI | Dashboard image and business-metrics case study | Add the supporting analytical report, explain metric definitions and methodology |
-| [google-drive-file-renamer](https://github.com/karinakaisarova-prog/google-drive-file-renamer) | Automation | Google Apps Script for renaming files in Google Drive | Document safe preview mode, duplicate-name handling, execution logs, and test scenarios |
 | [karinakaisarova-prog](https://github.com/karinakaisarova-prog) | Portfolio index | Profile README and links to selected work | Keep the project index current and make the strongest case studies easy to discover |
 
 ## How to read the portfolio
