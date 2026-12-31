@@ -19,7 +19,6 @@ Some repositories are published as complete case studies; others are concise dem
 | [eda-spb-apataments-sales](https://github.com/karinakaisarova-prog/eda-spb-apataments-sales) | Exploratory data analysis | Notebook exploring apartment sales in Saint Petersburg | Correct the repository spelling when convenient |
 | [Business-Metrics-Analysis-Saransk](https://github.com/karinakaisarova-prog/Business-Metrics-Analysis-Saransk) | Business analytics / BI | Dashboard image and business-metrics case study | Add the supporting analytical report, explain metric definitions and methodology, and reconcile figures across materials |
 | [google-drive-file-renamer](https://github.com/karinakaisarova-prog/google-drive-file-renamer) | Automation | Google Apps Script for renaming files in Google Drive | Document safe preview mode, duplicate-name handling, execution logs, and test scenarios |
-| [application-register-automation](https://github.com/karinakaisarova-prog/application-register-automation) | Office automation / VBA (archived) | Earlier public version of Excel and Word automation modules; development continues in a private repository | No further changes planned in this repository |
 | [karinakaisarova-prog](https://github.com/karinakaisarova-prog) | Portfolio index | Profile README and links to selected work | Keep the project index current and make the strongest case studies easy to discover |
 
 ## How to read the portfolio
