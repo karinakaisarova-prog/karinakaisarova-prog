@@ -10,9 +10,7 @@ title: Проекты — Карина Кайсарова
 | Проект | Кратко | Стек / ключевое | Ссылка |
 |---|---|---|---|
 | HR-analitics | Анализ HR-метрик: удовлетворённость и риск увольнения | Jupyter Notebook, pandas | https://github.com/karinakaisarova-prog/HR-analitics |
-| TED-talks | Анализ выступлений TED и дашборд | Yandex DataLens | https://github.com/karinakaisarova-prog/TED-talks |
 | Business-Metrics-Analysis-Saransk | Бизнес-метрики сервиса доставки еды в Саранске | BI, визуализация | https://github.com/karinakaisarova-prog/Business-Metrics-Analysis-Saransk |
-| google-drive-file-renamer | Переименование файлов на Google Диске | Google Apps Script | https://github.com/karinakaisarova-prog/google-drive-file-renamer |
 
 Учебные проекты в закрытых репозиториях (по запросу):
 
