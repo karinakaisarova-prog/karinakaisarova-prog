@@ -45,13 +45,23 @@
 - Разработка дашбордов в Яндекс DataLens и Apache Superset.
 - Учебные и самостоятельные аналитические проекты собраны в отдельных репозиториях.
 
-## Избранные проекты
+## Проекты по направлениям
 
-- [TED Talks Insights](https://github.com/karinakaisarova-prog/TED-talks) — аналитический дашборд в Yandex DataLens.
-- [HR-аналитика](https://github.com/karinakaisarova-prog/HR-analitics) — проект анализа удовлетворённости и риска увольнения сотрудников.
-- [Бизнес-метрики Саранска](https://github.com/karinakaisarova-prog/Business-Metrics-Analysis-Saransk) — анализ DAU, конверсии, Retention и LTV.
-- [Продажи квартир в Санкт-Петербурге](https://github.com/karinakaisarova-prog/eda-spb-apataments-sales) — исследовательский анализ рынка недвижимости.
-- [Google Drive File Renamer](https://github.com/karinakaisarova-prog/google-drive-file-renamer) — автоматизация переименования файлов через Google Apps Script.
+### Data Science
+- [HR-аналитика](https://github.com/karinakaisarova-prog/HR-analitics) — удовлетворённость и риск увольнения сотрудников.
+- Учебные проекты (закрытые репозитории, покажу по запросу): отток клиентов связи, выбор региона для бурения, токсичные комментарии, активность покупателей, прогноз удоя и вкуса молока, спрос на такси, оценка автомобиля с пробегом.
+
+### Аналитика данных и BI
+- [TED Talks Insights](https://github.com/karinakaisarova-prog/TED-talks) — дашборд в Yandex DataLens.
+- [Бизнес-метрики Саранска](https://github.com/karinakaisarova-prog/Business-Metrics-Analysis-Saransk) — DAU, конверсия, Retention и LTV сервиса доставки еды.
+- Учебные проекты (по запросу): A/B-тест, аренда самокатов, финансирование стартапов, рынок квартир Санкт-Петербурга, игровая индустрия.
+
+### Рабочая автоматизация
+- [Google Drive File Renamer](https://github.com/karinakaisarova-prog/google-drive-file-renamer) — переименование файлов через Google Apps Script.
+- [Автоматизация реестра приложений](https://github.com/karinakaisarova-prog/application-register-automation) — ранняя версия макросов Excel и Word (архив).
+
+### Приложения
+- Собственные приложения и эксперименты — в закрытых репозиториях.
 
 ## Направления сотрудничества
 
